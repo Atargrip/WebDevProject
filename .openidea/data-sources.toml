@@ -1,0 +1,73 @@
+[[data-source]]
+comment = ""
+database = ""
+driver = "sqlite"
+file = "D:/Сабақ/Сабақи/Разработка веб/WebDevProject/data/database.sqlite"
+host = "localhost"
+id = "64acafa3-b2a4-4b81-bbf8-1f807557aada"
+name = "sqlite"
+properties = []
+readOnly = false
+savePassword = false
+ssl = "prefer"
+sslCaFile = ""
+sslCertFile = ""
+sslKeyFile = ""
+url = ""
+urlOnly = false
+user = ""
+vendor = ""
+
+[data-source.introspection]
+allDatabases = true
+allSchemas = true
+databases = []
+objectFilter = ""
+schemas = []
+showSystem = false
+showTemplates = false
+
+[data-source.options]
+defaultSchema = ""
+instantClient = ""
+singleDatabase = false
+startupScript = ""
+timeZone = ""
+transaction = "auto"
+
+[[data-source]]
+comment = ""
+database = ""
+driver = "mysql"
+host = "localhost"
+id = "d3e81fc0-4c3a-4a6b-9dc0-3b95abb289f8"
+name = "MySQL"
+port = 3306
+properties = []
+readOnly = false
+savePassword = false
+ssl = "prefer"
+sslCaFile = ""
+sslCertFile = ""
+sslKeyFile = ""
+url = ""
+urlOnly = false
+user = "root"
+vendor = ""
+
+[data-source.introspection]
+allDatabases = true
+allSchemas = true
+databases = []
+objectFilter = ""
+schemas = []
+showSystem = false
+showTemplates = false
+
+[data-source.options]
+defaultSchema = ""
+instantClient = ""
+singleDatabase = false
+startupScript = ""
+timeZone = ""
+transaction = "auto"

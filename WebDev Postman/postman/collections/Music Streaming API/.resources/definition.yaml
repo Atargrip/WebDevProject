@@ -1,0 +1,6 @@
+$kind: collection
+description: |-
+  Коллекция запросов для Music Streaming API (SQLite + Express).
+  Включает маршруты для страниц, пользователей, музыки и избранных треков (Favorites).
+variables:
+  baseUrl: http://localhost:3000

@@ -1,0 +1,5 @@
+$kind: http-request
+description: ""
+url: "{{baseUrl}}/api/users/1/favorites/2"
+method: DELETE
+order: 4000

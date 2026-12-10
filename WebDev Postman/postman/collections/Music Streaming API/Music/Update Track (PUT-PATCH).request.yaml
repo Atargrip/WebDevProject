@@ -1,0 +1,17 @@
+$kind: http-request
+name: Update Track (PUT/PATCH)
+description: Обновить данные трека по ID (передается в URL).
+url: "{{baseUrl}}/api/music/5"
+method: PUT
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "title": "Im in it (Remix)",
+      "artist": "YE",
+      "duration": "4:05",
+      "genre": "Industrial, HIP-HOP"
+    }
+order: 5000

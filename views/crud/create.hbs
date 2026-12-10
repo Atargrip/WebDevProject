@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Добавление трека</title>
+    <meta charset="utf-8"/>
+    <style>.field { width: 180px; }</style>
+</head>
+<body>
+<h1>Добавление трека</h1>
+<form action="/{{baseUrl}}/create" method="POST">
+    <label>Название</label><br>
+    <input name="title" class="field"/><br><br>
+    <label>Артист</label><br>
+    <input name="artist" class="field"/><br><br>
+    <label>Длина трека</label><br>
+    <input name="duration" class="field"/><br><br>
+    <label>Жанр</label><br>
+    <input name="genre" class="field"/><br><br>
+    <input type="submit" value="Отправить"/>
+</form>
+<a href="/{{baseUrl}}">К списку треков</a>
+</body>
+</html>

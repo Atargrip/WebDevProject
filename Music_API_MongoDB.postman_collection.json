@@ -1,0 +1,298 @@
+{
+  "info": {
+    "_postman_id": "c1f7b8a2-9e23-4f91-8842-8c109a93ef01",
+    "name": "Music API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "GET /music",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/mongoapi/music",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "mongoapi",
+            "music"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET /music?genre=Hip-Hop",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/mongoapi/music?genre=Hip-Hop",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "mongoapi",
+            "music"
+          ],
+          "query": [
+            {
+              "key": "genre",
+              "value": "Hip-Hop"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET /music?artist=YE",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/mongoapi/music?artist=YE",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "mongoapi",
+            "music"
+          ],
+          "query": [
+            {
+              "key": "artist",
+              "value": "YE"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "POST /music - Bohemian Rhapsody",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Bohemian Rhapsody\",\n  \"artist\": \"Queen\",\n  \"duration\": \"5:55\",\n  \"genre\": \"Rock\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/mongoapi/music",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "mongoapi",
+            "music"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "POST /music - Christian Dior Denim Flow",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Christian Dior Denim Flow\",\n  \"artist\": \"YE\",\n  \"duration\": \"6:51\",\n  \"genre\": \"Hip-Hop\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/mongoapi/music",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "mongoapi",
+            "music"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "POST /music - Prayer",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Prayer\",\n  \"artist\": \"Kendrick Lamar\",\n  \"duration\": \"5:21\",\n  \"genre\": \"Hip-Hop\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/mongoapi/music",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "mongoapi",
+            "music"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "POST /music - Lose Yourself",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Lose Yourself\",\n  \"artist\": \"Eminem\",\n  \"duration\": \"5:26\",\n  \"genre\": \"Hip-Hop\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/mongoapi/music",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "mongoapi",
+            "music"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "POST /music - Im in it2",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Im in it2\",\n  \"artist\": \"YE\",\n  \"duration\": \"4:00\",\n  \"genre\": \"Industrial, HIP-HOP\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/mongoapi/music",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "mongoapi",
+            "music"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET /music/:id",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/mongoapi/music/ID_ТРЕКА",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "mongoapi",
+            "music",
+            "ID_ТРЕКА"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "PUT /music/:id",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Bohemian Rhapsody (Remastered)\",\n  \"artist\": \"Queen\",\n  \"duration\": \"5:55\",\n  \"genre\": \"Classic Rock\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/mongoapi/music/ID_ТРЕКА",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "mongoapi",
+            "music",
+            "ID_ТРЕКА"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "DELETE /music/:id",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/mongoapi/music/ID_ТРЕКА",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "mongoapi",
+            "music",
+            "ID_ТРЕКА"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

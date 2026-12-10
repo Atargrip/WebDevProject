@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "title": "Bohemian Rhapsody",
+    "artist": "Queen",
+    "duration": "5:55",
+    "genre": "Rock"
+  },
+  {
+    "id": 2,
+    "title": "Christian Dior Denim Flow",
+    "artist": "YE",
+    "duration": "6:51",
+    "genre": "Hip-Hop"
+  },
+  {
+    "id": 3,
+    "title": "Prayer",
+    "artist": "Kendrick Lamar",
+    "duration": "5:21",
+    "genre": "Hip-Hop"
+  },
+  {
+    "id": 4,
+    "title": "Lose Yourself",
+    "artist": "Eminem",
+    "duration": "5:26",
+    "genre": "Hip-Hop"
+  },
+  {
+    "id": 5,
+    "title": "Im in it2",
+    "artist": "YE",
+    "duration": "4:00",
+    "genre": "Industrial, HIP-HOP"
+  }
+]

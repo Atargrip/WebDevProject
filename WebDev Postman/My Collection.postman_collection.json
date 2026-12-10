@@ -1,0 +1,423 @@
+{
+  "info": {
+    "_postman_id": "c6fb388b-558e-4a00-96c4-1d7e4f92bf42",
+    "name": "Music Streaming API",
+    "description": "Коллекция запросов для Music Streaming API (SQLite + Express).\nВключает маршруты для страниц, пользователей, музыки и избранных треков (Favorites).",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3000",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "Pages & Service",
+      "item": [
+        {
+          "name": "Get Main HTML Page",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                ""
+              ]
+            },
+            "description": "Возвращает главную HTML страницу сервиса стриминга."
+          },
+          "response": []
+        },
+        {
+          "name": "Get Text Info",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/text",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "text"
+              ]
+            },
+            "description": "Возвращает текстовое описание сервиса."
+          },
+          "response": []
+        },
+        {
+          "name": "Get API Info (JSON)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/json",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "json"
+              ]
+            },
+            "description": "Возвращает метаданные и статус сервиса в формате JSON."
+          },
+          "response": []
+        },
+        {
+          "name": "Get Hello with Query Param",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/hello?name=Aset",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "hello"
+              ],
+              "query": [
+                {
+                  "key": "name",
+                  "value": "Aset"
+                }
+              ]
+            },
+            "description": "Приветственное сообщение с query-параметром name."
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Users",
+      "item": [
+        {
+          "name": "Get All Users",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/users",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "users"
+              ]
+            },
+            "description": "Получить список всех пользователей из базы данных."
+          },
+          "response": []
+        },
+        {
+          "name": "Get User By ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/users/1",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "users",
+                "1"
+              ]
+            },
+            "description": "Получить пользователя по ID (например ID: 1)."
+          },
+          "response": []
+        },
+        {
+          "name": "Create User",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Нурлан\",\n  \"email\": \"nurlan@example.com\",\n  \"subscription\": \"premium\",\n  \"favoriteGenre\": \"Rock\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/users",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "users"
+              ]
+            },
+            "description": "Создать нового пользователя в базе данных."
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Music",
+      "item": [
+        {
+          "name": "Get All Music",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/music",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "music"
+              ]
+            },
+            "description": "Получить список всех музыкальных треков."
+          },
+          "response": []
+        },
+        {
+          "name": "Filter Music (by Genre & Artist)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/music?genre=Hip-Hop&artist=YE",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "music"
+              ],
+              "query": [
+                {
+                  "key": "genre",
+                  "value": "Hip-Hop"
+                },
+                {
+                  "key": "artist",
+                  "value": "YE"
+                }
+              ]
+            },
+            "description": "Фильтрация треков по жанру и имени исполнителя."
+          },
+          "response": []
+        },
+        {
+          "name": "Get Music By ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/music/1",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "music",
+                "1"
+              ]
+            },
+            "description": "Получить один трек по ID (например ID: 1)."
+          },
+          "response": []
+        },
+        {
+          "name": "Create Track",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"title\": \"Black Skinhead\",\n  \"artist\": \"YE\",\n  \"duration\": \"3:08\",\n  \"genre\": \"Industrial\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/music",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "music"
+              ]
+            },
+            "description": "Добавить новый трек в базу данных."
+          },
+          "response": []
+        },
+        {
+          "name": "Update Track (PUT/PATCH)",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"title\": \"Im in it (Remix)\",\n  \"artist\": \"YE\",\n  \"duration\": \"4:05\",\n  \"genre\": \"Industrial, HIP-HOP\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/music/5",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "music",
+                "5"
+              ]
+            },
+            "description": "Обновить данные трека по ID (передается в URL)."
+          },
+          "response": []
+        },
+        {
+          "name": "Delete Track",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/music/5",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "music",
+                "5"
+              ]
+            },
+            "description": "Удалить трек из базы данных по его ID."
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Favorites (Понравившиеся песни)",
+      "item": [
+        {
+          "name": "Get User Favorites",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/users/1/favorites",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "users",
+                "1",
+                "favorites"
+              ]
+            },
+            "description": "Получить список всех понравившихся треков пользователя (например пользователя с ID: 1)."
+          },
+          "response": []
+        },
+        {
+          "name": "Add Favorite Track (Body)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"trackId\": 2\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/users/1/favorites",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "users",
+                "1",
+                "favorites"
+              ]
+            },
+            "description": "Добавить трек в избранное пользователя (ID трека передается в теле JSON: `{\"trackId\": 2}`)."
+          },
+          "response": []
+        },
+        {
+          "name": "Add Favorite Track (URL Param)",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/users/1/favorites/3",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "users",
+                "1",
+                "favorites",
+                "3"
+              ]
+            },
+            "description": "Альтернативный способ: добавить трек в избранное пользователя через URL (user: 1, track: 3)."
+          },
+          "response": []
+        },
+        {
+          "name": "Remove Track from Favorites",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/users/1/favorites/2",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "users",
+                "1",
+                "favorites",
+                "2"
+              ]
+            },
+            "description": "Удалить трек из понравившихся песен пользователя (user: 1, track: 2)."
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}

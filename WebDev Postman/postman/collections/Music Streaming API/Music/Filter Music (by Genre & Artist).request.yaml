@@ -1,0 +1,8 @@
+$kind: http-request
+description: ""
+url: "{{baseUrl}}/api/music?genre=Hip-Hop&artist=YE"
+method: GET
+queryParams:
+  genre: Hip-Hop
+  artist: YE
+order: 2000

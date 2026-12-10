@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Редактирование трека</title>
+    <meta charset="utf-8"/>
+    <style>.field { width: 180px; }</style>
+</head>
+<body>
+<h1>Редактирование трека</h1>
+<form action="/{{baseUrl}}/edit/{{track.id}}" method="POST">
+    <label>Название</label><br>
+    <input name="title" class="field" value="{{track.title}}"/><br><br>
+    <label>Артист</label><br>
+    <input name="artist" class="field" value="{{track.artist}}"/><br><br>
+    <label>Длина трека</label><br>
+    <input name="duration" class="field" value="{{track.duration}}"/><br><br>
+    <label>Жанр</label><br>
+    <input name="genre" class="field" value="{{track.genre}}"/><br><br>
+    <input type="submit" value="Отправить"/>
+</form>
+<a href="/{{baseUrl}}">К списку треков</a>
+</body>
+</html>

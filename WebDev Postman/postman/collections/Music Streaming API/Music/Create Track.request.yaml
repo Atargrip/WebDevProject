@@ -1,0 +1,16 @@
+$kind: http-request
+description: ""
+url: "{{baseUrl}}/api/music"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "title": "Black Skinhead",
+      "artist": "YE",
+      "duration": "3:08",
+      "genre": "Industrial"
+    }
+order: 4000

@@ -1,0 +1,109 @@
+body {
+    font-family: sans-serif;
+    background: #121212;
+    color: #fff;
+    padding: 40px;
+    text-align: center;
+}
+
+h1 {
+    color: #1db954;
+    font-size: 2.5rem;
+}
+
+p {
+    font-size: 1.2rem;
+    color: #b3b3b3;
+}
+
+.nav-menu {
+    margin-bottom: 30px;
+}
+
+.nav-menu a {
+    color: #b3b3b3;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+.nav-menu a:hover {
+    color: #1db954;
+}
+
+.albums-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+    margin: 40px auto;
+    max-width: 1000px;
+}
+
+.album-card {
+    background: #181818;
+    border-radius: 8px;
+    padding: 16px;
+    width: 210px;
+    text-align: left;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    transition: transform 0.2s ease, background 0.2s ease;
+    cursor: pointer;
+}
+
+.album-card:hover {
+    background: #282828;
+    transform: translateY(-4px);
+}
+
+.album-cover {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    background: #242424;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3.5rem;
+    margin-bottom: 14px;
+}
+
+.album-details {
+    display: flex;
+    flex-direction: column;
+}
+
+.album-title {
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: #ffffff;
+    margin: 0 0 6px 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.album-artist {
+    font-size: 0.9rem;
+    color: #b3b3b3;
+    margin: 0 0 6px 0;
+}
+
+.album-year {
+    font-size: 0.8rem;
+    color: #1db954;
+    font-weight: 500;
+}
+
+footer {
+    margin-top: 50px;
+    padding-top: 20px;
+    border-top: 1px solid #282828;
+}
+
+footer p {
+    font-size: 0.9rem;
+    color: #727272;
+}

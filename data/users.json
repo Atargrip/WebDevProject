@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "Алихан",
+    "email": "alikhan@example.com",
+    "subscription": "premium",
+    "favoriteGenre": "Rock"
+  },
+  {
+    "id": 2,
+    "name": "Аружан",
+    "email": "aruzhan@example.com",
+    "subscription": "free",
+    "favoriteGenre": "Pop"
+  },
+  {
+    "id": 3,
+    "name": "Сержан",
+    "email": "serzhan@example.com",
+    "subscription": "premium",
+    "favoriteGenre": "Hip-Hop"
+  },
+  {
+    "id": 4,
+    "name": "Диас",
+    "email": "dias@example.com",
+    "subscription": "free",
+    "favoriteGenre": "Electronic"
+  }
+]

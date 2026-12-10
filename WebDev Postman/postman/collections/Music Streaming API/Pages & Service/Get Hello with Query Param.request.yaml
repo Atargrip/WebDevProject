@@ -1,0 +1,7 @@
+$kind: http-request
+description: ""
+url: "{{baseUrl}}/hello?name=Aset"
+method: GET
+queryParams:
+  name: Aset
+order: 4000
